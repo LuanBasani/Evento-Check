@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Check</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Evento<span>Check</span></h1>
+        <label id="btn-dark">
+            <input id="dark-check" type="checkbox">
+            <span id="dark-icon">🌙</span>
+            <span id="light-icon">☀️</span>
+        </label>
+    </header>
+    <main>
+        <section class="form-section">
+        <h2>Cadastrar Convidado <span class="badge">Novo</span></h2>
+        <p>Aperte ESC para limpar informações !</p>
+        <div class="form-card">
+        <div id="error-msg">
+        </div>
+        <form id="form-cadastro" novalidate>
+            <div class="form-row">
+                <label for="nome">Nome *</label>
+                <input type="text" id="nome" placeholder="Ex: Carlos" />
+            </div>
+                <div class="form-row">
+                <label for="sobrenome">Sobrenome *</label>
+                <input type="text" id="sobrenome" placeholder="Ex: Mendes" />
+            </div>
+            <div class="form-row">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" placeholder="Ex: carlos@empresa.com" />
+            </div>
+            <div class="form-row">
+                <label for="telefone">Telefone *</label>
+                <input type="tel" id="telefone" placeholder="Ex: (19) 99999-0000" />
+            </div>
+            <div class="form-row">
+                <label for="empresa">Empresa / Organização *</label>
+                <input type="text" id="empresa" placeholder="Ex: SENAI Americana" />
+            </div>
+            <button type="submit" id="btn-submit">✓ Confirmar Presença</button>
+        </form>
+        </div>
+    </section>
+    <section class="list-section">
+            <h2>Lista de Confirmados</h2>
+            <ul id="conviado-list"></ul>
+        </section>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
